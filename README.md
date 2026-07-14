@@ -4,8 +4,8 @@
 A machine learning web application that predicts the likelihood of diabetes using patient health indicators. This project highlights the efficient use of pipelines and Column Transformer, that make the process of data processing maintainable and organized.
 
 ## 📸 Application Preview
-!(images/app_1.png)
-!(images/app_2.png)
+![App screenshot1](images/app_1.PNG)
+![App screenshot2](images/app_2.PNG)
 
 ## Features
 - Logistic Regression Model
